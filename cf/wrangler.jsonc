@@ -1,0 +1,13 @@
+{
+ "name": "mintscope",
+ "main": "src/worker.ts",
+ "compatibility_date": "2025-11-01",
+ "compatibility_flags": [
+  "nodejs_compat"
+ ],
+ "vars": {
+  "PUBLIC_BASE_URL": "https://mintscope.rezamilani81.workers.dev",
+  "X402_PAY_TO": "0x93714D5970f511Ac22f0E5635D3fBF538f717cd4",
+  "PRICE_USDC": "2.99"
+ }
+}
